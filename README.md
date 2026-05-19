@@ -38,6 +38,17 @@ Before going to the next section:
     (ii) `final_submission.csv` contains the nct_id of the studies in the test set along with corresponding model predictions.
 
 
+# Clinical Trial Enrollment Duration Prediction
 
+Predicting enrollment duration for clinical studies using XGBoost + SHAP explainability.
+
+## Highlights
+- medCPT biomedical embeddings for textual features
+- SHAP analysis for model explainability  
+- MAE: 11.46 | RMSE: 15.29
+- Features: trial phase, funder type, enrollment count, study design
+
+## Tech Stack
+XGBoost, SHAP, scikit-learn, medCPT, TF-IDF, pandas
 **IMPORTANT**: Do not that all of the notebooks in the `Feature Engineering` section is run on kaggle on the `TPU VM V3-8` because of high memory requirements. The notebooks may crash if you don't have enough RAM in your system. Also, The model was trained in a Sagemaker-Studio Jupyterlab space running ml.g4dn.16xlarge instance.
 
